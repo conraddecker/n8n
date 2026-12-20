@@ -1,0 +1,14 @@
+{
+	"name": "n8n",
+	"short_name": "n8n",
+	"display": "standalone",
+	"scope": "../",
+	"background_color": "#ffffff",
+	"icons": [
+		{
+			"src": "apple-touch-icon.png",
+			"sizes": "180x180",
+			"type": "image/png"
+		}
+	]
+}
